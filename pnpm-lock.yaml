@@ -18,8 +18,8 @@ devDependencies:
     specifier: 5.3.14
     version: 5.3.14
   caniuse-db:
-    specifier: 1.0.30001528
-    version: 1.0.30001528
+    specifier: 1.0.30001830
+    version: 1.0.30001830
   clean-publish:
     specifier: ^4.2.0
     version: 4.2.0
@@ -446,8 +446,8 @@ packages:
     engines: {node: '>=6'}
     dev: true
 
-  /caniuse-db@1.0.30001528:
-    resolution: {integrity: sha512-zoSN2vQkRdmaU9kioR5ivoXt+tMgDqz32xTMXdFFQJrzwR1YbBwRJjzHTHEwYouxGnP38WwIKJz39IOQ0uYIXQ==}
+  /caniuse-db@1.0.30001830:
+    resolution: {integrity: sha512-Qx0zLnd9lM/7ETNsfZB+Dk5TVr3kKkEXi3Ivuluf6KECMj3toujllxE6LBoSaoOWvQu30crjDI4/H4IMU/tFKQ==}
     dev: true
 
   /chalk@4.1.2:
